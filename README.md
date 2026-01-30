@@ -1,6 +1,6 @@
-# WireShadow
+# NetPulse
 
-WireShadow is a lightweight, low-level network sniffer built with Python using raw sockets. It captures Ethernet frames and manually parses IPv4, TCP, and UDP headers without relying on external libraries.
+NetPulse is a lightweight, low-level network sniffer built with Python using raw sockets. It captures Ethernet frames and manually parses IPv4, TCP, and UDP headers without relying on external libraries.
 
 ## Features
 - **Raw Socket Implementation:** Directly interacts with the Network Interface Card.
