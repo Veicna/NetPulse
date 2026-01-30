@@ -15,4 +15,5 @@ NetPulse is a lightweight, low-level network sniffer built with Python using raw
 Raw sockets require root privileges to access the network stack. Run the script with `sudo`:
 
 ```bash
+git clone https://github.com/Veicna/NetPulse.git
 sudo python3 main.py
